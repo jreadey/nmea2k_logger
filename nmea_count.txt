@@ -1,0 +1,24 @@
+  130820     2196  BEP Marine: CZone Alarm String Response
+       65014     1952  Utility Phase A Basic AC Quantities
+       65013     1952  Utility Phase A AC Power
+       65016     1952  Utility Total AC Power
+      127505     1758  Fluid Level
+      127501     1708  Binary Switch Bank Status
+      129284     1466  Navigation Data
+      129283     1466  Cross Track Error
+      128275     1466  Distance Log
+      126992     1466  System Time
+      129539     1465  GNSS DOPs
+      128267     1465  Water Depth
+      127509      976  Inverter Status
+      127507      976  Charger Status
+      130316      732  Temperature Extended Range
+      130312      732  Temperature
+      129038      389  AIS Class A Position Report
+       60928      324  ISO Address Claim
+      126993      265  Heartbeat
+      129039      233  AIS Class B Position Report
+       59904      147  ISO Request
+      129810      136  AIS Class B static data (msg 24 Part B)
+      129809      108  AIS Class B static data (msg 24 Part A)
+      129794       16  AIS Class A Static and Voyage Related Data
